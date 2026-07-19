@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Gesture-driven 3D Experience interaction loop</title>
+  <desc id="desc">A browser interaction loop from camera landmarks through gesture classification and state mapping to a Three.js scene, with a fallback input path.</desc>
+  <rect width="1600" height="900" fill="#f2f4f1"/>
+  <text x="96" y="82" fill="#0d6b53" font-family="ui-monospace, monospace" font-size="20" font-weight="700" letter-spacing="3">INTERACTION LOOP / 04</text>
+  <text x="96" y="168" fill="#18211d" font-family="Arial, sans-serif" font-size="58" font-weight="600">From movement to scene state</text>
+  <text x="96" y="220" fill="#59635e" font-family="Arial, sans-serif" font-size="25">A real-time browser loop designed with explicit fallbacks and state boundaries.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96 348)"><rect width="250" height="202" rx="12" fill="#ffffff" stroke="#aeb8b1"/><text x="24" y="44" fill="#0d6b53" font-family="ui-monospace, monospace" font-size="17">CAPTURE</text><text x="24" y="95" fill="#18211d" font-size="29" font-weight="600">Camera</text><text x="24" y="140" fill="#59635e" font-size="20">Frame stream</text><text x="24" y="174" fill="#59635e" font-size="20">Permission state</text></g>
+    <path d="M358 449H438" stroke="#0d6b53" stroke-width="3"/><path d="m428 440 12 9-12 9" fill="none" stroke="#0d6b53" stroke-width="3"/>
+    <g transform="translate(452 348)"><rect width="250" height="202" rx="12" fill="#ffffff" stroke="#aeb8b1"/><text x="24" y="44" fill="#0d6b53" font-family="ui-monospace, monospace" font-size="17">INTERPRET</text><text x="24" y="95" fill="#18211d" font-size="29" font-weight="600">Landmarks</text><text x="24" y="140" fill="#59635e" font-size="20">Gesture class</text><text x="24" y="174" fill="#59635e" font-size="20">Confidence gate</text></g>
+    <path d="M714 449H794" stroke="#0d6b53" stroke-width="3"/><path d="m784 440 12 9-12 9" fill="none" stroke="#0d6b53" stroke-width="3"/>
+    <g transform="translate(808 348)"><rect width="250" height="202" rx="12" fill="#d9e9e2" stroke="#0d6b53"/><text x="24" y="44" fill="#0d6b53" font-family="ui-monospace, monospace" font-size="17">MAP</text><text x="24" y="95" fill="#18211d" font-size="29" font-weight="600">Scene state</text><text x="24" y="140" fill="#59635e" font-size="20">Intent mapping</text><text x="24" y="174" fill="#59635e" font-size="20">Transition rules</text></g>
+    <path d="M1070 449H1150" stroke="#0d6b53" stroke-width="3"/><path d="m1140 440 12 9-12 9" fill="none" stroke="#0d6b53" stroke-width="3"/>
+    <g transform="translate(1164 348)"><rect width="340" height="202" rx="12" fill="#18211d"/><text x="24" y="44" fill="#63cba6" font-family="ui-monospace, monospace" font-size="17">RENDER</text><text x="24" y="95" fill="#edf2ee" font-size="29" font-weight="600">Three.js scene</text><text x="24" y="140" fill="#a8b2ac" font-size="20">Object transforms</text><text x="24" y="174" fill="#a8b2ac" font-size="20">Visual feedback</text></g>
+  </g>
+  <g transform="translate(452 646)"><rect width="606" height="112" rx="12" fill="#ffffff" stroke="#aeb8b1" stroke-dasharray="9 8"/><text x="28" y="44" fill="#0d6b53" font-family="ui-monospace, monospace" font-size="17">FALLBACK PATH</text><text x="28" y="80" fill="#59635e" font-family="Arial, sans-serif" font-size="22">Pointer and keyboard controls preserve access to the scene.</text></g>
+  <path d="M755 646V570" stroke="#0d6b53" stroke-width="3" stroke-dasharray="8 8"/>
+</svg>
