@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Applied AI & Operations Product Builder
 
-## Getting Started
+A bilingual, recruiter-focused portfolio for Applied AI, AI Automation, AI Solutions, and AI Product Engineering roles.
 
-First, run the development server:
+The site presents practical AI products, automation workflows, and full-stack systems through four evidence-led case studies. English is the default locale and every public page has a Vietnamese equivalent.
+
+## Stack
+
+- Next.js App Router with TypeScript
+- Tailwind CSS v4 and semantic CSS tokens
+- Motion for focused entrance, reveal, and hover interactions
+- `next/image` and static generation
+- Playwright and axe-core for end-to-end accessibility checks
+
+## Local development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). The root route redirects to `/en`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quality checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run typecheck
+npm run test:e2e
+npm run build
+npm run check:links
+python3 scripts/verify-cv.py
+```
 
-## Learn More
+## Content and routes
 
-To learn more about Next.js, take a look at the following resources:
+- Typed bilingual content: `src/content/site-content.ts`
+- Public project evidence: `public/images/projects`
+- Editorial hero asset: `public/images/editorial`
+- Home routes: `/en` and `/vi`
+- Case studies: `/en/work/[slug]` and `/vi/work/[slug]`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The Manufacturing Resource Audit evidence is published under the anonymized EcoLedger identity. The source PDF is intentionally not exposed in v1.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+Set `NEXT_PUBLIC_SITE_URL` to the final public origin when deploying outside Vercel. On Vercel, the application can derive its preview origin from `VERCEL_URL`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npx vercel
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Version 1 intentionally has no analytics, custom domain, or contact backend. Locale-matched English and Vietnamese CVs are available from the site.
